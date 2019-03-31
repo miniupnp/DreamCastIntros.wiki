@@ -9,4 +9,6 @@ My development machine was a Pentium 200MMX PC running windows 98 hooked to the 
 
 The toolchain was a version 2.95 gcc for sh4 running under Windows thanks to cygwin. I don't remember if there was a libc, but I avoided using it anyway, you'll see calls to custom dc_memset() dc_memcpy() etc.
 
+I had Microsoft Visual C++ 6 installed on the machine and used it to build the PC tools.
+
 
