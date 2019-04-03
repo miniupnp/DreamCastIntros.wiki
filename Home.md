@@ -1,7 +1,7 @@
 # Introduction
 
 I became interested in DreamCast development around year 2000 and taught myself the Hitachi SH-4 assembler.
-A friend of mine soldered a RS232 5V serial port to my DreamCast (The DreamCast has a 3.3V serial port available on its motherboard) and I used the [Serial upload slave](http://mc.pp.se/dc/serslave.html) from [Marcus Comstedt](http://mc.pp.se/dc/) to test my code on the DreamCast.
+A friend of mine soldered a RS232 12V serial port to my DreamCast (The DreamCast has a 3.3V serial port available on its motherboard) and I used the [Serial upload slave](http://mc.pp.se/dc/serslave.html) from [Marcus Comstedt](http://mc.pp.se/dc/) to test my code on the DreamCast.
 
 At a point, I had contact with the [Echelon](https://en.wikipedia.org/wiki/Echelon_(warez)) DreamCast warez release group. This group had already released some cracktro, and I was interested in coding some for them.
 
